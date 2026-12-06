@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0056c00b-1102-48d4-ab3f-b861ab5225e8" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="HelloWorldApp" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000561842518677" />
+      <entry key="S2" value="1.377711825379817" />
+      <entry key="S5" value="2.8738087499206175" />
+      <entry key="S10" value="4.842114083039921" />
+      <entry key="S30" value="10.770070555882546" />
+      <entry key="S60" value="17.802456744922573" />
+      <entry key="M2" value="27.52961024842728" />
+      <entry key="M5" value="48.21897363072575" />
+      <entry key="M10" value="76.78168942198484" />
+      <entry key="M15" value="99.01569535192783" />
+      <entry key="M30" value="138.3409953227717" />
+      <entry key="H1" value="169.46058075090576" />
+      <entry key="H2" value="189.36634482097202" />
+      <entry key="H4" value="200.67091168075842" />
+      <entry key="D1" value="210.86967593927943" />
+      <entry key="W1" value="212.6937602218255" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="5.178311808774372E-188" />
+      <entry key="MS500" value="3.490098141873946E-38" />
+      <entry key="S2" value="4.3222452916425533E-10" />
+      <entry key="S5" value="1.7959066721871814E-4" />
+      <entry key="S10" value="0.013401144250355629" />
+      <entry key="S30" value="0.23754431606570103" />
+      <entry key="S60" value="0.4920556015371663" />
+      <entry key="M2" value="0.8241856731368135" />
+      <entry key="M5" value="2.6934071859597" />
+      <entry key="M10" value="6.273479592427643" />
+      <entry key="M15" value="8.808351366362782" />
+      <entry key="M30" value="12.736561168168414" />
+      <entry key="H1" value="15.493200299580144" />
+      <entry key="H2" value="17.13943719959985" />
+      <entry key="H4" value="18.04101536632611" />
+      <entry key="D1" value="18.836007700379003" />
+      <entry key="W1" value="18.97646824111368" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.566682003860967E-4" />
+      <entry key="MS500" value="0.17356919214859542" />
+      <entry key="S2" value="0.93609611055913" />
+      <entry key="S5" value="2.531797847852525" />
+      <entry key="S10" value="4.5812142069938" />
+      <entry key="S30" value="10.819404327475084" />
+      <entry key="S60" value="18.145814792514454" />
+      <entry key="M2" value="28.24047480012307" />
+      <entry key="M5" value="50.82117706975899" />
+      <entry key="M10" value="82.97289116435797" />
+      <entry key="M15" value="107.75147721777184" />
+      <entry key="M30" value="151.02696646503375" />
+      <entry key="H1" value="184.92326015657287" />
+      <entry key="H2" value="206.48892284364968" />
+      <entry key="H4" value="218.70305386694753" />
+      <entry key="D1" value="229.70413903168" />
+      <entry key="W1" value="231.67000613766797" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: true
+}</component>
+  <component name="ProjectId" id="3MrV8KHGxzpHgDAyQpYo39LTvMv" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "Gradle.Build HelloWorldApp.executor": "Run",
+    "Gradle.HelloWorldApp [:MainKt.main()].executor": "Run",
+    "Kotlin.MainKt.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "android.gradle.sync.needed": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Projects/KotlinAppsIMadeForNoReason/HelloWorldApp",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="MainKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="main" />
+      <shortenClasspath name="NONE" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Kotlin.MainKt" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0056c00b-1102-48d4-ab3f-b861ab5225e8" name="Changes" comment="" />
+      <created>1796108514300</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796108514300</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
